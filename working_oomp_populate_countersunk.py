@@ -10,7 +10,7 @@ def generate(**kwargs):
 
     extras_sizes = {}
     extras_sizes["m2"] = [3, 5, 6, 8, 10, 12, 14, 16, 20, 22, 25]
-    extras_sizes["m3"] = [4, 5, 6, 8, 10, 12, 16, 20, 25, 30, 35]
+    extras_sizes["m3"] = [4, 5, 6, 8, 10, 12, 15, 16, 20, 25, 30, 35]
     extras_sizes["m4"] = [6, 8, 10, 12, 16, 20, 25, 30, 35, 40]
 
     for extra_size in extras_sizes:

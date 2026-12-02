@@ -15,7 +15,7 @@ Representative example: Hardware Screw Button Head Hex Head Black M2 5 Diameter 
 
 ## Parts
 
-Browse **833 records** in the [part folders](parts/).
+Browse **836 records** in the [part folders](parts/).
 
 ## Assembly
 
