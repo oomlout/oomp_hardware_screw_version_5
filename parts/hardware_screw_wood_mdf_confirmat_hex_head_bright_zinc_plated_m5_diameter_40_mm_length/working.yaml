@@ -1,0 +1,522 @@
+bip_39_2_word_array:
+- stuff
+- legend
+bip_39_2_word_no_space: stufflegend
+bip_39_2_word_space: stuff legend
+bip_39_2_word_underscore: stuff_legend
+bip_39_3_word_array:
+- stuff
+- legend
+- blossom
+bip_39_3_word_no_space: stufflegendblossom
+bip_39_3_word_space: stuff legend blossom
+bip_39_3_word_underscore: stuff_legend_blossom
+bip_39_4_word_array:
+- stuff
+- legend
+- blossom
+- mango
+bip_39_4_word_no_space: stufflegendblossommango
+bip_39_4_word_space: stuff legend blossom mango
+bip_39_4_word_underscore: stuff_legend_blossom_mango
+bip_39_full_array:
+- stuff
+- legend
+- blossom
+- mango
+- easy
+- general
+- dose
+- rent
+- lonely
+- oblige
+- clerk
+- focus
+bip_39_full_no_space: stufflegendblossommangoeasygeneraldoserentlonelyobligeclerkfocus
+bip_39_full_space: stuff legend blossom mango easy general dose rent lonely oblige
+    clerk focus
+bip_39_full_underscore: stuff_legend_blossom_mango_easy_general_dose_rent_lonely_oblige_clerk_focus
+confirmat_details:
+    head_diameter_mm: 7.3
+    hex_drive_mm: 3
+    recommended_board_thickness_max_mm: 15
+    recommended_board_thickness_min_mm: 12
+    requires_pre_drilling: true
+    thread_pitch_mm: 2.4
+    typical_application: Lightweight carcasses, drawers and compact units
+directory: parts/hardware_screw_wood_mdf_confirmat_hex_head_bright_zinc_plated_m5_diameter_40_mm_length
+id: hardware_screw_wood_mdf_confirmat_hex_head_bright_zinc_plated_m5_diameter_40_mm_length
+id_no_class: hardware_screw_wood_mdf_confirmat_hex_head_bright_zinc_plated_m5_diameter_40_mm_length
+id_no_size: hardware_screw_wood_mdf_confirmat_hex_head_bright_zinc_plated_m5_diameter_40_mm_length
+id_no_type: hardware_screw_wood_mdf_confirmat_hex_head_bright_zinc_plated_m5_diameter_40_mm_length
+label_drawer: &id001
+    bip39: stuff legend blossom
+    bip39_size: 2.237
+    code: SC
+    description: Confirmat screw / Ø5 / 40 mm / 3 mm hex socket / Bright zinc plated
+    detail_lines:
+    - 3 mm hex socket
+    - Bright zinc plated
+    detail_size: 2.05
+    detail_y: 18.900000000000002
+    diagram: <path d="M2 4H3L4 5H17L19 6V8L17 9H4L3 10H2Z M2 6H5V8H2 M9 5L8 9 M11.5
+        5L10.5 9 M14 5L13 9 M16.5 5L15.5 9"/>
+    drive_symbol: <circle cx="5" cy="5" r="4.5" fill="#ffffff"/><path d="M5 1L8.46
+        3V7L5 9L1.54 7V3Z" transform="translate(1.5 1.5) scale(0.7)" fill="#000000"/>
+    length: '40'
+    length_size: 7.8
+    length_x: 18.02234375
+    name: Confirmat screw
+    name_lines:
+    - Confirmat
+    - screw
+    name_size: 3.2
+    thread: Ø5
+    thread_size: 6.5
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_screw_wood_mdf_confirmat_hex_head_bright_zinc_plated_m5_diameter_40_mm_length
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_screw_wood_mdf_confirmat_hex_head_bright_zinc_plated_m5_diameter_40_mm_length
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_screw_wood_mdf_confirmat_hex_head_bright_zinc_plated_m5_diameter_40_mm_length
+md5: d78ff06043945cc19065b283b304a9ad
+md5_10: d78ff06043
+md5_10_upper: D78FF06043
+md5_5: d78ff
+md5_5_upper: D78FF
+md5_6: d78ff0
+md5_6_alpha: 8esj4p
+md5_6_alpha_legacy: 8esj4
+md5_6_alpha_upper: 8ESJ4P
+md5_6_upper: D78FF0
+name: Hardware Screw Wood Mdf Confirmat Hex Head Bright Zinc Plated M5 Diameter 40
+    Mm Length
+name_no_class: Hardware Screw Wood Mdf Confirmat Hex Head Bright Zinc Plated M5 Diameter
+    40 Mm Length
+name_no_size: Hardware Screw Wood Mdf Confirmat Hex Head Bright Zinc Plated M5 Diameter
+    40 Mm Length
+name_no_type: Hardware Screw Wood Mdf Confirmat Hex Head Bright Zinc Plated M5 Diameter
+    40 Mm Length
+name_proper: Hardware Screw Wood Mdf Confirmat Hex Head Bright Zinc Plated M5 Diameter
+    40 Mm Length
+name_space: hardware screw wood mdf confirmat hex head bright zinc plated m5 diameter
+    40 mm length
+name_upper: HARDWARE SCREW WOOD MDF CONFIRMAT HEX HEAD BRIGHT ZINC PLATED M5 DIAMETER
+    40 MM LENGTH
+oobb_details:
+    drive_style: hex_head
+    length: 40_mm_length
+    oobb_name: screw
+    screw_colour: bright_zinc_plated
+    screw_style: confirmat
+    thread_size: m5_diameter
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        description: label_drawer
+        dict_data:
+            label_drawer: *id001
+        file_output: label_drawer.svg
+        file_template: C:\gh\oomp_hardware_screw_version_5\source_file\template_jinja\label_drawer\working.svg.j2
+    file_test: ''
+oomp_key: oomp_hardware_screw_wood_mdf_confirmat_hex_head_bright_zinc_plated_m5_diameter_40_mm_length
+supplier_data:
+    amazon_uk:
+        brand: SS8
+        checked_on: '2026-12-29'
+        match_basis: Confirmat size and hex socket
+        pack_quantity: '10'
+        supplier: amazon_uk
+        supplier_id: B0HTQM54DL
+        supplier_part_number: B0HTQM54DL
+        supplier_website: https://www.amazon.co.uk/dp/B0HTQM54DL
+    arvo_helat:
+        supplier: arvo_helat
+        supplier_id: '493379'
+        supplier_part_number: '493379'
+        supplier_website: https://www.arvo-helat.fi/en/screws/confirmat-screw
+svg_details:
+    diameter_mm: 5.0
+    drive_style: hex_head
+    drive_symbol_gap_mm: 3.0
+    head_diameter_mm: 7.3
+    head_height_mm: 1.2005553499465136
+    head_rim_mm: 0.45
+    length_mm: 40.0
+    screw_style: confirmat
+    shoulder_length_mm: 6
+    socket_depth_mm: 2.18
+    socket_width_mm: 3.06
+    stylesheet: project_bolt
+    svg_name: screw_diagrams
+    thread_pitch_mm: 2.4
+    tip_diameter_mm: 3.2
+    variants:
+        plain: diagram_plain.svg
+        solid: diagram_solid.svg
+        threaded: diagram_threaded.svg
+taxonomy_1: hardware
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Hardware
+taxonomy_1_first_letter: h
+taxonomy_1_first_letter_upper: H
+taxonomy_1_length_1: h
+taxonomy_1_length_2: ha
+taxonomy_1_length_3: har
+taxonomy_1_length_4: hard
+taxonomy_1_length_5: hardw
+taxonomy_1_upper: HARDWARE
+taxonomy_1_upper_length_1: H
+taxonomy_1_upper_length_2: HA
+taxonomy_1_upper_length_3: HAR
+taxonomy_1_upper_length_4: HARD
+taxonomy_1_upper_length_5: HARDW
+taxonomy_2: screw
+taxonomy_2_capital: Screw
+taxonomy_2_first_letter: s
+taxonomy_2_first_letter_upper: S
+taxonomy_2_length_1: s
+taxonomy_2_length_2: sc
+taxonomy_2_length_3: scr
+taxonomy_2_length_4: scre
+taxonomy_2_length_5: screw
+taxonomy_2_upper: SCREW
+taxonomy_2_upper_length_1: S
+taxonomy_2_upper_length_2: SC
+taxonomy_2_upper_length_3: SCR
+taxonomy_2_upper_length_4: SCRE
+taxonomy_2_upper_length_5: SCREW
+taxonomy_3: wood_mdf
+taxonomy_3_capital: Wood Mdf
+taxonomy_3_first_letter: w
+taxonomy_3_first_letter_upper: W
+taxonomy_3_length_1: w
+taxonomy_3_length_2: wo
+taxonomy_3_length_3: woo
+taxonomy_3_length_4: wood
+taxonomy_3_length_5: wood_
+taxonomy_3_upper: WOOD_MDF
+taxonomy_3_upper_length_1: W
+taxonomy_3_upper_length_2: WO
+taxonomy_3_upper_length_3: WOO
+taxonomy_3_upper_length_4: WOOD
+taxonomy_3_upper_length_5: WOOD_
+taxonomy_4: confirmat
+taxonomy_4_capital: Confirmat
+taxonomy_4_first_letter: c
+taxonomy_4_first_letter_upper: C
+taxonomy_4_length_1: c
+taxonomy_4_length_2: co
+taxonomy_4_length_3: con
+taxonomy_4_length_4: conf
+taxonomy_4_length_5: confi
+taxonomy_4_upper: CONFIRMAT
+taxonomy_4_upper_length_1: C
+taxonomy_4_upper_length_2: CO
+taxonomy_4_upper_length_3: CON
+taxonomy_4_upper_length_4: CONF
+taxonomy_4_upper_length_5: CONFI
+taxonomy_5: hex_head
+taxonomy_5_capital: Hex Head
+taxonomy_5_first_letter: h
+taxonomy_5_first_letter_upper: H
+taxonomy_5_length_1: h
+taxonomy_5_length_2: he
+taxonomy_5_length_3: hex
+taxonomy_5_length_4: hex_
+taxonomy_5_length_5: hex_h
+taxonomy_5_upper: HEX_HEAD
+taxonomy_5_upper_length_1: H
+taxonomy_5_upper_length_2: HE
+taxonomy_5_upper_length_3: HEX
+taxonomy_5_upper_length_4: HEX_
+taxonomy_5_upper_length_5: HEX_H
+taxonomy_6: bright_zinc_plated
+taxonomy_6_capital: Bright Zinc Plated
+taxonomy_6_first_letter: b
+taxonomy_6_first_letter_upper: B
+taxonomy_6_length_1: b
+taxonomy_6_length_2: br
+taxonomy_6_length_3: bri
+taxonomy_6_length_4: brig
+taxonomy_6_length_5: brigh
+taxonomy_6_upper: BRIGHT_ZINC_PLATED
+taxonomy_6_upper_length_1: B
+taxonomy_6_upper_length_2: BR
+taxonomy_6_upper_length_3: BRI
+taxonomy_6_upper_length_4: BRIG
+taxonomy_6_upper_length_5: BRIGH
+taxonomy_7: m5_diameter
+taxonomy_7_capital: M5 Diameter
+taxonomy_7_first_letter: m
+taxonomy_7_first_letter_upper: M
+taxonomy_7_length_1: m
+taxonomy_7_length_2: m5
+taxonomy_7_length_3: m5_
+taxonomy_7_length_4: m5_d
+taxonomy_7_length_5: m5_di
+taxonomy_7_upper: M5_DIAMETER
+taxonomy_7_upper_length_1: M
+taxonomy_7_upper_length_2: M5
+taxonomy_7_upper_length_3: M5_
+taxonomy_7_upper_length_4: M5_D
+taxonomy_7_upper_length_5: M5_DI
+taxonomy_8: 40_mm_length
+taxonomy_8_capital: 40 mm Length
+taxonomy_8_first_letter: '4'
+taxonomy_8_first_letter_upper: '4'
+taxonomy_8_length_1: '4'
+taxonomy_8_length_2: '40'
+taxonomy_8_length_3: '40_'
+taxonomy_8_length_4: 40_m
+taxonomy_8_length_5: 40_mm
+taxonomy_8_upper: 40_MM_LENGTH
+taxonomy_8_upper_length_1: '4'
+taxonomy_8_upper_length_2: '40'
+taxonomy_8_upper_length_3: '40_'
+taxonomy_8_upper_length_4: 40_M
+taxonomy_8_upper_length_5: 40_MM
+taxonomy_9: ''
+three_d_model_details:
+    checked_on: '2026-10-13'
+    commercial_lengths_mm:
+    - 40
+    - 50
+    coordinate_system:
+        axis: +Z towards head
+        glb_units: metres
+        glb_up_axis: Y
+        head_top_z_mm: 40.0
+        length_convention: overall
+        origin: tip centre
+        stl_units: mm
+    dimension_status: similar_product_visualization
+    dimensional_specification: Generic bright zinc plated Confirmat with internal
+        hex drive
+    family: confirmat
+    generation_status: ready
+    generator: parametric_screw
+    length_status: supplier_length
+    material:
+        base_colour_srgb:
+        - 0.73
+        - 0.76
+        - 0.8
+        coat_roughness: 0.28
+        coat_weight: 0.02
+        metallic: 1.0
+        microtexture_height_um: 0.8
+        microtexture_spacing_mm: 0.025
+        name: Bright zinc plated steel
+        note: Bright zinc finish with neutral cool highlights; passivation colour
+            is unspecified.
+        roughness: 0.23
+        roughness_variation: 0.035
+    model_formats:
+    - stl
+    - glb
+    modelling_choices:
+        certification: Catalogue visualization. Board thicknesses and uses come from
+            the supplied table. Dimensions vary between manufacturers.
+        display: Smooth thread envelope with matching shoulder, flange, guide and
+            socket.
+        head: Flat flange with a 120 degree underside and small tangent fillet. Rim
+            thickness and fillet are visual estimates.
+        identity: Generic furniture connector. The catalogue diameter token represents
+            the outside thread diameter in mm.
+        runout: Grooves blend into the shoulder over half a pitch.
+        shoulder: Smooth full-diameter shoulder. The specified shoulder length includes
+            the flange and cone.
+        socket: Recessed hex with mouth chamfer and flat floor. Nominal key size is
+            separate from socket clearance. No cover-cap hole.
+        thread: Coarse single-start right-hand helix with estimated asymmetric 15
+            and 30 degree flanks measured from the radial plane and a narrow flat
+            crest.
+        tip: Flat guide end blends to the core with a short bevel. The crest grows
+            over the first pitch.
+    note: Generic Confirmat visualization. Catalogue visualization. Board thicknesses
+        and uses come from the supplied table. Dimensions vary between manufacturers.
+    output_folder: three_d_model
+    parameters:
+        countersink_angle_deg: 120
+        diameter_mm: 5.0
+        drive_style: hex_head
+        finish: bright_zinc_plated
+        handedness: right
+        head_diameter_mm: 7.3
+        head_height_mm: 1.2005553499465136
+        head_rim_mm: 0.45
+        head_style: countersunk
+        head_top_z_mm: 40.0
+        hex_key_mm: 3
+        leading_flank_deg: 30
+        length_convention: overall
+        length_mm: 40.0
+        load_flank_deg: 15
+        overall_length_mm: 40.0
+        pitch_mm: 2.4
+        shoulder_length_mm: 6
+        socket_across_flats_mm: 3.06
+        socket_depth_mm: 2.18
+        standard: Confirmat furniture connector
+        thread_coverage: partial
+        thread_crest_fraction: 0.045
+        thread_minor_diameter_mm: 3.4
+        thread_profile: confirmat
+        thread_starts: 1
+        tip_chamfer_mm: 0.09999999999999987
+        tip_diameter_mm: 3.2
+        underhead_fillet_mm: 0.15
+    priority: 12
+    renders:
+        high:
+            file: render_high.png
+            pixels: 2048
+            variant: full
+            view: isometric
+        low:
+            file: render_low.png
+            pixels: 512
+            variant: display
+            view: isometric
+        product_high:
+            file: render_product_high.png
+            pixels: 2048
+            variant: full
+            view: product
+        product_low:
+            file: render_product_low.png
+            pixels: 512
+            variant: display
+            view: product
+    schema_version: 1
+    selection:
+        standard_file: confirmat.yaml
+        thread_coverage: partial
+    sources:
+    -   title: Arvo-Helat zinc plated Confirmats
+        url: https://www.arvo-helat.fi/en/screws/confirmat-screw
+        use: 5 and 7 mm sizes, flanges, finishes and hex key sizes.
+    -   title: Krepmarket technical catalogue, page 72
+        url: https://krepmir.su/wp-content/uploads/2019/07/1-16-Krepmarket_tech_katalog_2-2_compressed.pdf#page=72
+        use: 5 and 7 mm pitch, core, end, shoulder and socket dimensions. Use the
+            plain socket variant without a cap bore.
+    -   title: PATTA catalogue, printed page 20
+        url: https://www.patta.com/web_files/br/?file_id=7&fs=fs1&func=download&tb=sec_catalogues_download#page=21
+        use: 6.3 and 7 mm chipboard pitch option, flange and shoulder range.
+    -   title: GTV furniture fittings, WK-CF6450-01
+        url: https://api2.gtv.com.pl/pimcore/assets/attachments/karta_produktowa/Karta_produktowa_PL-EN-RU__2021_157.pdf
+        use: 6.4 x 50 dimensions and socket key. Chrome product used for dimensions
+            only.
+    -   title: Klimas WKOS and WKOD
+        url: https://wkret-met.com.ua/wp-content/uploads/2019/04/WKOD-WKOS.pdf
+        use: Blunt guide and pre-drilling. The 6.3 mm model uses the requested 9.5
+            mm flange instead of the Klimas 10 mm variant.
+    -   title: pgb zinc plated 6.4 x 50
+        url: https://www.pgb-polska.com/en-gb/256349/confirmat-screw-64x50-zp
+        use: Zinc plated finish option.
+    standard: Confirmat furniture connector
+    standard_lengths_mm: []
+    standard_limits:
+        head_diameter_mm:
+        - 7.2
+        - 7.5
+    studio:
+        adaptive_threshold: 0.015
+        denoise: true
+        device: auto
+        engine: cycles
+        exposure: 0.0
+        floor_colour_srgb:
+        - 0.93
+        - 0.935
+        - 0.94
+        floor_roughness: 0.55
+        framing_margin: 0.13
+        high_samples: 160
+        lights:
+        -   colour:
+            - 1.0
+            - 0.96
+            - 0.9
+            height: 5.0
+            name: Key softbox
+            position:
+            - -3
+            - -4
+            - 6
+            power: 650.0
+            width: 4.0
+        -   colour:
+            - 0.9
+            - 0.95
+            - 1.0
+            height: 4.0
+            name: Fill softbox
+            position:
+            - 4
+            - -1
+            - 3
+            power: 330.0
+            width: 3.0
+        -   colour:
+            - 1.0
+            - 1.0
+            - 1.0
+            height: 5.0
+            name: Rim strip
+            position:
+            - 1
+            - 4
+            - 4
+            power: 850.0
+            width: 1.2
+        low_samples: 48
+        poses:
+            isometric:
+                camera_eye:
+                - 1
+                - -1
+                - 1
+                orientation: tip down, head up
+                projection: orthographic
+            product:
+                camera_eye:
+                - -6
+                - -10
+                - 6
+                orientation: lying on side, head to left
+                projection: orthographic
+                support: Head rim and threaded shaft rest on ground; solve tilt from
+                    mesh.
+                yaw_degrees: -12.0
+        seed: 7991
+        view_transform: AgX
+        world_colour:
+        - 0.78
+        - 0.82
+        - 0.9
+        world_strength: 0.35
+    units: mm
+    variants:
+        display:
+            angular_segments: 32
+            fillet_segments: 4
+            samples_per_pitch: 1
+        full:
+            angular_segments: 96
+            fillet_segments: 12
+            samples_per_pitch: 48
+    views:
+    - isometric
+    - front
+    - back
+    - left
+    - right
+    - top
+    - bottom
+url_chat: ''

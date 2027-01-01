@@ -1,0 +1,161 @@
+{
+  "artifacts": {
+    "README.md": {
+      "bytes": 1934,
+      "sha256": "37d80edb92dde5eca76125e1ea42c87da932dbd8f0433229febe9b7b7c4339b4"
+    },
+    "display/back.svg": {
+      "bytes": 6270,
+      "sha256": "0834fd414c969d04616d539efb82b7dbfa618e414d8c2f463e1d3c3503774480"
+    },
+    "display/bottom.svg": {
+      "bytes": 6130,
+      "sha256": "90f4ccf2b3183ac87acd0013f7351f04b075ba4a4aa1171d65137bc0d9adf484"
+    },
+    "display/front.svg": {
+      "bytes": 6273,
+      "sha256": "5c54a9e07941f92242a5c12f647d8bd06550f2fe30e315bb9eea7acece8f4663"
+    },
+    "display/isometric.svg": {
+      "bytes": 8476,
+      "sha256": "a843991cd6b2f20989aebf8223c5301f0d190070ddc62ad132b5aba609ebabaf"
+    },
+    "display/left.svg": {
+      "bytes": 6194,
+      "sha256": "f0c11dbdc6a1cd32e11aa4f0dba7927557dc4e6643892210ff13faf00f169184"
+    },
+    "display/right.svg": {
+      "bytes": 6189,
+      "sha256": "84981f4ad117095727d0c8bbcfabda1ff3e87b6feceaa805301b090728b69c64"
+    },
+    "display/top.svg": {
+      "bytes": 6333,
+      "sha256": "272763122064e5eef50081dff6224c4cd076c9d70f1b4fe558a53ce28b8d2287"
+    },
+    "full/back.svg": {
+      "bytes": 237428,
+      "sha256": "91cc2fbd1e56414978965c1e6796a74938a4a5515abeedcce6d798fbb2ad0671"
+    },
+    "full/bottom.svg": {
+      "bytes": 251036,
+      "sha256": "59410c6f80a5f74f17c8a4566cbbfbc6f2366d211f2ab33da5b34a4f73e22069"
+    },
+    "full/front.svg": {
+      "bytes": 236312,
+      "sha256": "c38a590d77b46a90851ed1bf9178ed92f63ca0ee22c00599b7b7b5d09cf07fb3"
+    },
+    "full/isometric.svg": {
+      "bytes": 235873,
+      "sha256": "e586e44e04878c926842563343c08b81ecc2615d1503aae504ed28f62e8700d2"
+    },
+    "full/left.svg": {
+      "bytes": 239291,
+      "sha256": "4b7d593516d653721182f92b4f6f11caeb96e501b601decb9eefe485be897b5d"
+    },
+    "full/right.svg": {
+      "bytes": 234614,
+      "sha256": "f320b5ec7b4343a657c9f9fc987bb142d24fcb88494cccc7cb011ac53200fd12"
+    },
+    "full/top.svg": {
+      "bytes": 13671,
+      "sha256": "613a164cea251a3eb516bdadb8efe4207d7f38f45fab5f8332b52dab3fd8572b"
+    },
+    "model.py": {
+      "bytes": 32560,
+      "sha256": "994960d541fa2b51821c428c80aeb4597ceeeabe57c1e1ba4fd38304e07e52f4"
+    },
+    "model_display.glb": {
+      "bytes": 35160,
+      "sha256": "aae25437865e8ba4483197617fdb68e0db666e38e0bad5f35dfb221eb10b0892"
+    },
+    "model_display.stl": {
+      "bytes": 91284,
+      "sha256": "3bbe89194b76802148bb6831eee4f4b6b2fc8c74c6353798ddb855d5c507c1fc"
+    },
+    "model_full.glb": {
+      "bytes": 2414844,
+      "sha256": "87f80a3e18f2a013cf686f13c0cb65782ca6ae5090df88d9c297d0f5138d2eec"
+    },
+    "model_full.stl": {
+      "bytes": 6701484,
+      "sha256": "cee030deb1139c59e362b53c9a626fdab173a9289abc2ae203ebfbd14941ee27"
+    },
+    "parameters.json": {
+      "bytes": 8092,
+      "sha256": "6a1cd8406d91e8679922b3bbe76ea31fe575ff9edc7ba2cedd51bc5d7eade804"
+    },
+    "render_high.png": {
+      "bytes": 3618117,
+      "sha256": "f01a990b063cc819dd76ebc82e34b53d925319f84d9c4bc2ec6b360b72b6afbd"
+    },
+    "render_low.png": {
+      "bytes": 219710,
+      "sha256": "983c93b1bbbd68a7a270ea792a2fb979f89c64141b3a3eb54f3878b9633a530b"
+    },
+    "render_product_high.png": {
+      "bytes": 3465703,
+      "sha256": "b7d1bfdccd55a590d739bea1bffb37c74290244edc331b31bca9e8859b425015"
+    },
+    "render_product_low.png": {
+      "bytes": 222876,
+      "sha256": "1762e4a7bfb5cad5aeef375e700bf15d251d0426fd0f1250c22ca533c946a6e7"
+    },
+    "render_scene.json": {
+      "bytes": 5062,
+      "sha256": "5f1c5088b2e59a7ad7cd2327a93cbf6463e0559e7818cfc982a5bd7dd283dfd4"
+    },
+    "requirements.txt": {
+      "bytes": 159,
+      "sha256": "28d3bd256f74029ed53f3f1e0d97af6fe46e8e66ce5713c70e4e093d000d01e4"
+    },
+    "studio.blend": {
+      "bytes": 2734454,
+      "sha256": "eb80aa2b62746c045819fac62b8e234059f378da3e2b7373e25b81d95c8d06b6"
+    }
+  },
+  "dimension_status": "similar_product_visualization",
+  "fingerprint": "9247f0128908e17c84194af211f4f778bb23407ea5adb126540b6c53cb3404c9",
+  "length_status": "supplier_length",
+  "models": {
+    "display": {
+      "bounds_mm": [
+        [
+          -3.6500000953674316,
+          -3.6500000953674316,
+          0.0
+        ],
+        [
+          3.6500000953674316,
+          3.6500000953674316,
+          40.0
+        ]
+      ],
+      "connected_solids": 1,
+      "triangles": 1824,
+      "vertices": 914,
+      "volume_mm3": 765.4336744008702,
+      "watertight": true
+    },
+    "full": {
+      "bounds_mm": [
+        [
+          -3.6500000953674316,
+          -3.6500000953674316,
+          0.0
+        ],
+        [
+          3.6500000953674316,
+          3.6500000953674316,
+          40.0
+        ]
+      ],
+      "connected_solids": 1,
+      "triangles": 134028,
+      "vertices": 67016,
+      "volume_mm3": 491.11781749353673,
+      "watertight": true
+    }
+  },
+  "schema_version": 1,
+  "standard": "Confirmat furniture connector"
+}

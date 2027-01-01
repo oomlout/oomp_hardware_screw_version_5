@@ -1,0 +1,161 @@
+{
+  "artifacts": {
+    "README.md": {
+      "bytes": 345,
+      "sha256": "5711c08f351f559fd8d3c4182d2f353b35043a4d21dc4c8382a79b7248bd3f73"
+    },
+    "display/back.svg": {
+      "bytes": 8780,
+      "sha256": "f11c36c49703ec2585ebf4592901d6eb8f67bbff0d84d0ee53c97a34475c8566"
+    },
+    "display/bottom.svg": {
+      "bytes": 9992,
+      "sha256": "d33247f8ae7a84f10eefdc0231fd2cfa4fd03b0884184504e86b07d06d5a2727"
+    },
+    "display/front.svg": {
+      "bytes": 8783,
+      "sha256": "8a0cd25bcacff7973ae3bc86650aaadc6a68935482fb82fbb5c28ce4080c4492"
+    },
+    "display/isometric.svg": {
+      "bytes": 8624,
+      "sha256": "682abc50c589b8ba4a3325c40dbee5d27d08ed40ca717aafd0e98727d9e44a51"
+    },
+    "display/left.svg": {
+      "bytes": 8781,
+      "sha256": "e59c863a5616b3a8f91c98527f4051ba59039c1b6e908dfff7d50718c36cba54"
+    },
+    "display/right.svg": {
+      "bytes": 8768,
+      "sha256": "f3d640c32fafae2f0959e0179567c55942807b1f6e103aa583e6903edfba404a"
+    },
+    "display/top.svg": {
+      "bytes": 8305,
+      "sha256": "e360d75e9f29aeba82af44015357e2aefc86e828a34447a303d2225bb270c116"
+    },
+    "full/back.svg": {
+      "bytes": 62301,
+      "sha256": "ed2e0ef416775cb48d097d8787081e834d78c5792bde79ec746e4ffd73febcb0"
+    },
+    "full/bottom.svg": {
+      "bytes": 91411,
+      "sha256": "5c58148a46bacccbd33a848a071a928ae05b9ae43347c97020fee6805154c1df"
+    },
+    "full/front.svg": {
+      "bytes": 66006,
+      "sha256": "c1a779743bd2b2ab90e0fd3c88937b3576a5ebf373733d1fe8edc0fa80fc733c"
+    },
+    "full/isometric.svg": {
+      "bytes": 49710,
+      "sha256": "5d28b6303bcfe6573be58043c21a49e51e8f721498330c1279f60ee9d9103237"
+    },
+    "full/left.svg": {
+      "bytes": 65388,
+      "sha256": "d3a3252af815a68199a8e5eef31d89e5705804def1472e0adaa497879d8eea08"
+    },
+    "full/right.svg": {
+      "bytes": 63244,
+      "sha256": "c834f5949d762d39c2a576c2a539cea99fd77d02fee7bda9432671179db2539d"
+    },
+    "full/top.svg": {
+      "bytes": 14616,
+      "sha256": "c2185bd02ce57f253dccaebc31fb078efb048de886bac999a04a81022540046e"
+    },
+    "model.py": {
+      "bytes": 30350,
+      "sha256": "0cf2b72f4487243b772f5b38ce055760f2d2577fe9d75c95d8f9d6846836ff0f"
+    },
+    "model_display.glb": {
+      "bytes": 36188,
+      "sha256": "b9d2971076f6092dedc0e306344ab253458dcb8d58ac6c0d6ccff372a242be75"
+    },
+    "model_display.stl": {
+      "bytes": 94284,
+      "sha256": "e3fc79287078010b9a8dbb6cadbf4227bb45c9f077db2a65aae5e620a6a15bf7"
+    },
+    "model_full.glb": {
+      "bytes": 729120,
+      "sha256": "411a697512d9a31f7bff1b37e35a7fb71543662a7bbfba8b8b9eb81b554b52b3"
+    },
+    "model_full.stl": {
+      "bytes": 2019084,
+      "sha256": "8544855e6d5b1396b20977dcab68666601eddd0f2bb13d80b81da9b902372cc2"
+    },
+    "parameters.json": {
+      "bytes": 4718,
+      "sha256": "987ffedd2a1fb329dfc80dbef8c28a48348c5aa5539f02f2c94cdd64547c4ad6"
+    },
+    "render_high.png": {
+      "bytes": 3641643,
+      "sha256": "9b0bfa9f91337d09850193ce43e7aeee309620b18ac47f571fe37f6ac546b21a"
+    },
+    "render_low.png": {
+      "bytes": 236347,
+      "sha256": "9f05952653fa1a65afeef3899e9a062bcd53a2db45c4412569ceab68e8676115"
+    },
+    "render_product_high.png": {
+      "bytes": 3782911,
+      "sha256": "9600117f7024d36b78cc30b78b5f3f602d6a5713fb6a767e644c8008cb2452b5"
+    },
+    "render_product_low.png": {
+      "bytes": 250712,
+      "sha256": "f815037c0e6d1d8b92f02c2af225511f1f2a60d79f94dac9c7be236c78a0f558"
+    },
+    "render_scene.json": {
+      "bytes": 5021,
+      "sha256": "6ffc1d01692485f5d9926a7aa9ff4a3076f9f9ac325ab00806ba65559eb1abb8"
+    },
+    "requirements.txt": {
+      "bytes": 159,
+      "sha256": "28d3bd256f74029ed53f3f1e0d97af6fe46e8e66ce5713c70e4e093d000d01e4"
+    },
+    "studio.blend": {
+      "bytes": 969514,
+      "sha256": "d08335e3bf5edcc5f22ec106a11820fc0fc8178fcc946020df5f5c7aa75d6c27"
+    }
+  },
+  "dimension_status": "image_based_visualization",
+  "fingerprint": "e6bee55b72f98d878d9741d6b9b1c5d733e7141607bec47d00e1b2297cb447db",
+  "length_status": "label_interpreted",
+  "models": {
+    "display": {
+      "bounds_mm": [
+        [
+          -2.5,
+          -2.5,
+          0.0
+        ],
+        [
+          2.5,
+          2.5,
+          3.6500000953674316
+        ]
+      ],
+      "connected_solids": 1,
+      "triangles": 1884,
+      "vertices": 944,
+      "volume_mm3": 32.85238282792869,
+      "watertight": true
+    },
+    "full": {
+      "bounds_mm": [
+        [
+          -2.5,
+          -2.5,
+          0.0
+        ],
+        [
+          2.5,
+          2.5,
+          3.6500000953674316
+        ]
+      ],
+      "connected_solids": 1,
+      "triangles": 40380,
+      "vertices": 20192,
+      "volume_mm3": 29.350769347771756,
+      "watertight": true
+    }
+  },
+  "schema_version": 1,
+  "standard": "Gorffy kit label and catalogue visualization"
+}

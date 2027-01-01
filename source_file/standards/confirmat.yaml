@@ -1,0 +1,89 @@
+schema_version: 1
+units: mm
+standard: Confirmat furniture connector
+title: Generic bright zinc plated Confirmat with internal hex drive
+checked_on: '2026-10-13'
+head_style: countersunk
+length_convention: overall
+sources:
+- title: Arvo-Helat zinc plated Confirmats
+  url: https://www.arvo-helat.fi/en/screws/confirmat-screw
+  use: 5 and 7 mm sizes, flanges, finishes and hex key sizes.
+- title: Krepmarket technical catalogue, page 72
+  url: https://krepmir.su/wp-content/uploads/2019/07/1-16-Krepmarket_tech_katalog_2-2_compressed.pdf#page=72
+  use: 5 and 7 mm pitch, core, end, shoulder and socket dimensions. Use the plain socket variant without a cap bore.
+- title: PATTA catalogue, printed page 20
+  url: https://www.patta.com/web_files/br/?file_id=7&fs=fs1&func=download&tb=sec_catalogues_download#page=21
+  use: 6.3 and 7 mm chipboard pitch option, flange and shoulder range.
+- title: GTV furniture fittings, WK-CF6450-01
+  url: https://api2.gtv.com.pl/pimcore/assets/attachments/karta_produktowa/Karta_produktowa_PL-EN-RU__2021_157.pdf
+  use: 6.4 x 50 dimensions and socket key. Chrome product used for dimensions only.
+- title: Klimas WKOS and WKOD
+  url: https://wkret-met.com.ua/wp-content/uploads/2019/04/WKOD-WKOS.pdf
+  use: Blunt guide and pre-drilling. The 6.3 mm model uses the requested 9.5 mm flange instead of the Klimas 10 mm variant.
+- title: pgb zinc plated 6.4 x 50
+  url: https://www.pgb-polska.com/en-gb/256349/confirmat-screw-64x50-zp
+  use: Zinc plated finish option.
+modelling_choices:
+  identity: Generic furniture connector. The catalogue diameter token represents the outside thread diameter in mm.
+  head: Flat flange with a 120 degree underside and small tangent fillet. Rim thickness and fillet are visual estimates.
+  shoulder: Smooth full-diameter shoulder. The specified shoulder length includes the flange and cone.
+  thread: Coarse single-start right-hand helix with estimated asymmetric 15 and 30 degree flanks measured from the radial plane and a narrow flat crest.
+  runout: Grooves blend into the shoulder over half a pitch.
+  tip: Flat guide end blends to the core with a short bevel. The crest grows over the first pitch.
+  socket: Recessed hex with mouth chamfer and flat floor. Nominal key size is separate from socket clearance. No cover-cap hole.
+  display: Smooth thread envelope with matching shoulder, flange, guide and socket.
+  certification: Catalogue visualization. Board thicknesses and uses come from the supplied table. Dimensions vary between manufacturers.
+defaults: &defaults
+  dimension_status: similar_product_visualization
+  thread_profile: confirmat
+  thread_crest_fraction: 0.045
+  load_flank_deg: 15
+  leading_flank_deg: 30
+  countersink_angle_deg: 120
+  underhead_fillet_mm: 0.15
+  head_rim_mm: 0.6
+  hex_key_mm: 4
+  socket_across_flats_mm: 4.07
+  pitch_mm: 3.0
+  shoulder_length_mm: 10
+  standard_limits:
+    head_diameter_mm: [9.5, 9.5]
+sizes:
+  '5':
+    <<: *defaults
+    commercial_lengths_mm: [40, 50]
+    head_diameter_mm: 7.3
+    standard_limits: {head_diameter_mm: [7.2, 7.5]}
+    head_rim_mm: 0.45
+    shoulder_length_mm: 6
+    hex_key_mm: 3
+    socket_across_flats_mm: 3.06
+    socket_depth_mm: 2.18
+    pitch_mm: 2.4
+    thread_minor_diameter_mm: 3.4
+    tip_diameter_mm: 3.2
+  '6.3':
+    <<: *defaults
+    commercial_lengths_mm: [50]
+    head_diameter_mm: 9.5
+    socket_depth_mm: 2.85
+    thread_minor_diameter_mm: 4.25
+    tip_diameter_mm: 4.05
+    notes: Estimated core, guide diameter, hex clearance and socket depth from the adjacent size profiles.
+  '6.4':
+    <<: *defaults
+    commercial_lengths_mm: [50]
+    head_diameter_mm: 9.5
+    socket_depth_mm: 2.85
+    thread_minor_diameter_mm: 4.3
+    tip_diameter_mm: 4.1
+    notes: Estimated 3 mm pitch, shoulder length, core, guide diameter, hex clearance and socket depth from the adjacent size profiles.
+  '7':
+    <<: *defaults
+    commercial_lengths_mm: [40, 50, 70]
+    head_diameter_mm: 10
+    standard_limits: {head_diameter_mm: [10, 10.5]}
+    socket_depth_mm: 2.89
+    thread_minor_diameter_mm: 4.7
+    tip_diameter_mm: 4.5

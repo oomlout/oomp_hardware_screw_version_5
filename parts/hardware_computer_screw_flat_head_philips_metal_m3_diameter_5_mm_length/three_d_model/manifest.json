@@ -1,0 +1,161 @@
+{
+  "artifacts": {
+    "README.md": {
+      "bytes": 2138,
+      "sha256": "d13e5524646ed324f87749b6aeff36388fd023556e4a8b2095082b17536f3e5b"
+    },
+    "display/back.svg": {
+      "bytes": 5424,
+      "sha256": "d8a86c010d1b804b3de388b377a81ad6b5c7406398b39314496f3323af9ebc26"
+    },
+    "display/bottom.svg": {
+      "bytes": 6303,
+      "sha256": "be062d7d4ddb1fc089e0d77dca57ef5ad9938ac69100bb3ba314b3097cb67656"
+    },
+    "display/front.svg": {
+      "bytes": 5427,
+      "sha256": "626c99dd7a86be6cfbd2c6199291f316642c75c89266b47d7c88bd43474ee3e1"
+    },
+    "display/isometric.svg": {
+      "bytes": 6534,
+      "sha256": "31171347f32ea2936f1a6bacc27c5a729145daeccb6cb697657ef2c87056d75d"
+    },
+    "display/left.svg": {
+      "bytes": 5425,
+      "sha256": "8959de33a3e74cbd472a536d9148826d1be8b3f07daedbe67c348db8b6994704"
+    },
+    "display/right.svg": {
+      "bytes": 5418,
+      "sha256": "ebc3e00e0f4fb3fad657c9fb250bcb426f59727e72bbd6983ab7d8b004d6b181"
+    },
+    "display/top.svg": {
+      "bytes": 6296,
+      "sha256": "c73951f1153cef22138cb49da7ce09d7552ea7654ea95a5b00ec1ee234d0a1be"
+    },
+    "full/back.svg": {
+      "bytes": 66287,
+      "sha256": "c8a4d021f30379b4113572819653445955049282319d8982f9c91461d91feb11"
+    },
+    "full/bottom.svg": {
+      "bytes": 101094,
+      "sha256": "9043d1b4119873510a6b5c2e0f946fa400cdc8c9079eef2b7c2f468860a3c61a"
+    },
+    "full/front.svg": {
+      "bytes": 68872,
+      "sha256": "7e16b5b17091b1761990be9c707b8b691627f0e91cce0c6141fd9c4e334fcaa8"
+    },
+    "full/isometric.svg": {
+      "bytes": 65131,
+      "sha256": "5934e369bef9d26bc80fb78c9c20965e9bdc8644a630338a338094e663c16b83"
+    },
+    "full/left.svg": {
+      "bytes": 68359,
+      "sha256": "c7e1e8c65a634319ce09be48029fcf14332a5835f250be073e4927a4e7137fb2"
+    },
+    "full/right.svg": {
+      "bytes": 66573,
+      "sha256": "9190131031d4e0cf10aec98c4800571e422feb1a4846f843c17a189158e892c6"
+    },
+    "full/top.svg": {
+      "bytes": 13867,
+      "sha256": "6cba8bb6b9ddf8f22d7e92dbe1f6a86bbd4588dabf2d769ff9a5658f5d696998"
+    },
+    "model.py": {
+      "bytes": 30350,
+      "sha256": "0cf2b72f4487243b772f5b38ce055760f2d2577fe9d75c95d8f9d6846836ff0f"
+    },
+    "model_display.glb": {
+      "bytes": 24800,
+      "sha256": "35e5e8bbe4df39148794e8906b5e2aa8eeb4b6b349884e3ac959c5313b7ab5e8"
+    },
+    "model_display.stl": {
+      "bytes": 62084,
+      "sha256": "deaa32e10359833cd1dd8ba7c3f60fe842210e4791b8c4a63d48c3858c828655"
+    },
+    "model_full.glb": {
+      "bytes": 813352,
+      "sha256": "56bbefdd9f6e1c3571c30049c50e7861cce2194a7999db80a9d92679e731cf72"
+    },
+    "model_full.stl": {
+      "bytes": 2252484,
+      "sha256": "5743a0c78c4536b25b824ee343be3fbafd46acd90bcc6ebb4646e3bbf60e3247"
+    },
+    "parameters.json": {
+      "bytes": 8427,
+      "sha256": "13fffaea114cbc05d452e86de534445141f4450ff5baae957c7840542aa9bd47"
+    },
+    "render_high.png": {
+      "bytes": 3781356,
+      "sha256": "7acafddba1930903d9f9d92a43524432c1113a17aa1a4d7fda8288a887346f12"
+    },
+    "render_low.png": {
+      "bytes": 225770,
+      "sha256": "c867187e2011faacdcb7e8cbea7dfb371bdc5ef5968fd552f9ab319164b4b924"
+    },
+    "render_product_high.png": {
+      "bytes": 3720269,
+      "sha256": "e285bfef41ed35edfe47bc26b8dcf547ab5688681b8e2b6ebd0ca336d32e2829"
+    },
+    "render_product_low.png": {
+      "bytes": 247603,
+      "sha256": "fa5031ff7f2124bcf2bfe2f5ba69d246324252a4aa789746505cc1b2fd4cfe25"
+    },
+    "render_scene.json": {
+      "bytes": 5029,
+      "sha256": "234e4873d6dea86a8de41740a9895980faddcd48a2f325eed672fa51ec960e89"
+    },
+    "requirements.txt": {
+      "bytes": 159,
+      "sha256": "28d3bd256f74029ed53f3f1e0d97af6fe46e8e66ce5713c70e4e093d000d01e4"
+    },
+    "studio.blend": {
+      "bytes": 1077893,
+      "sha256": "a5f7b1bd72a03514be8b8f68306413dfec50bbbd1e8a64ef892bed5ada09be84"
+    }
+  },
+  "dimension_status": "image_based_visualization",
+  "fingerprint": "a540916d85fe05444ca42c36d479bc7500844f33afeffb1ce16790ad6a3d76e1",
+  "length_status": "supplier_length",
+  "models": {
+    "display": {
+      "bounds_mm": [
+        [
+          -2.799999952316284,
+          -2.799999952316284,
+          0.0
+        ],
+        [
+          2.799999952316284,
+          2.799999952316284,
+          5.0
+        ]
+      ],
+      "connected_solids": 1,
+      "triangles": 1240,
+      "vertices": 622,
+      "volume_mm3": 46.673334480784284,
+      "watertight": true
+    },
+    "full": {
+      "bounds_mm": [
+        [
+          -2.799999952316284,
+          -2.799999952316284,
+          0.0
+        ],
+        [
+          2.799999952316284,
+          2.799999952316284,
+          5.0
+        ]
+      ],
+      "connected_solids": 1,
+      "triangles": 45048,
+      "vertices": 22526,
+      "volume_mm3": 42.87264570359713,
+      "watertight": true
+    }
+  },
+  "schema_version": 1,
+  "standard": "DIN 965 A"
+}
